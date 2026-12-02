@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contactez-nous</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+    }
+
+    form {
+      background: #fff;
+      width: 100%;
+      max-width: 400px;
+      margin: 20px;
+      padding: 35px 30px;
+      border-radius: 16px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    h2 {
+      margin: 0 0 5px;
+      text-align: center;
+      color: #1e293b;
+    }
+
+    .sous-titre {
+      margin: 0 0 25px;
+      text-align: center;
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    input, textarea {
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 12px 14px;
+      font-size: 15px;
+      font-family: inherit;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    textarea { resize: vertical; }
+
+    button {
+      width: 100%;
+      padding: 13px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+      background: #2563eb;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    button:hover { background: #1d4ed8; }
+    button:active { transform: scale(0.98); }
+
+    p { margin: 20px 0 0; text-align: center; font-size: 14px; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <form action="/contacts" method="POST">
+    <h2>Contactez-nous</h2>
+    <p class="sous-titre">Remplissez le formulaire ci-dessous</p>
+    <input name="nom" placeholder="Nom" required>
+    <input name="email" type="email" placeholder="Email" required>
+    <textarea name="message" rows="4" placeholder="Message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+
+</body>
+</html>
